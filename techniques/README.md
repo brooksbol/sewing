@@ -9,6 +9,10 @@ Reusable workshop knowledge independent of any one garment. Project notes record
 - [Hand sewing and basting](hand-sewing.md) — Daruma 40/2, milliners needles, tailor's tacks.
 - [Hardware installation](hardware.md) — grommets, observed failures and press research.
 
+## Sourcing
+
+- [Supplier outreach by email](supplier-outreach.md) — Hi-Tex thread sample book and a reusable process for requesting samples and following referrals.
+
 ## Machines and workspace
 
 - [Machine inventory](machines/README.md) — three current machines, with owned vs candidate equipment distinguished.
