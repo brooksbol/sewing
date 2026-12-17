@@ -10,6 +10,18 @@ The workshop needed actual thread swatches to compare forest green and olive aga
 
 The maker saw the result as an unexpected example of having an assistant and thought the outcome might be better than what they would have obtained handling the outreach themselves. The maker supplied the sewing judgment and the reason to ask. The assistant handled the correspondence, including following the referral that could otherwise have stayed on the to-do list. The workshop now has a physical reference for future color matching. The case establishes receipt of the sample book. Cone purchases and sewing trials were outside this exchange.
 
+## Coats Epic shade card and single-cone sourcing · December 2026
+
+The workshop is evaluating Coats Epic Tex 40 for industrial lockstitch construction seams in tailoring and outerwear. The physical shade card will help match olive and forest-green thread to the shell fabrics before buying individual cones.
+
+- **December 12.** The workshop asked Coats for a physical shade card and a U.S. source for individual cones.
+- **December 14.** Coats arranged the shade card and referred cone orders to Komar Alliance. The workshop asked Komar about individual Epic Tex 40 cones in olive and forest green. Komar sent an automated acknowledgment.
+- **December 17.** Coats confirmed shipment by FedEx Ground, and the workshop replied with thanks. FedEx estimated delivery for December 18.
+
+**Open.** Shade card receipt, fabric color matches, and Komar's single-cone availability and pricing are pending.
+
+**Sources.** Coats and Komar Alliance correspondence, December 12–17, 2026, and the December 17 FedEx tracking check.
+
 ## Reuse the pattern
 
 1. Start with a real workshop decision and a concrete request. Give the supplier the product or material, intended use, relevant specifications and colors, and the smallest useful quantity. Ask for a swatch, sample, or written quote that will let the maker make the decision.
