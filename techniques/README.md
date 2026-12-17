@@ -11,7 +11,7 @@ Reusable workshop knowledge independent of any one garment. Project notes record
 
 ## Sourcing
 
-- [Supplier outreach by email](supplier-outreach.md) — Hi-Tex thread sample book and a reusable process for requesting samples and following referrals.
+- [Supplier outreach by email](supplier-outreach.md) — Hi-Tex and [Coats Epic](supplier-outreach.md#coats-epic-shade-card-and-single-cone-sourcing--december-2026) shade cards, single-cone sourcing, and following supplier referrals.
 
 ## Machines and workspace
 
